@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contatti – Nome Azienda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Pulsante che apre/chiude il menu -->
+  <button class="menu-btn" id="menuBtn" aria-label="Apri il menu" aria-expanded="false" aria-controls="menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <!-- Menu laterale a scomparsa -->
+  <nav class="menu" id="menu" aria-label="Menu principale">
+    <p class="menu-logo">Nome Azienda</p>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="prodotti.html">Prodotti</a></li>
+        <li><a href="chi-siamo.html">Chi siamo</a></li>
+        <li><a href="contatti.html" aria-current="page">Contatti</a></li>
+    </ul>
+  </nav>
+  <div class="overlay" id="overlay"></div>
+
+  <main>
+    <section class="content">
+      <h1>Contatti</h1>
+      <p class="lead">Scrivici o chiamaci, rispondiamo volentieri.</p>
+      <div class="rows">
+        <div><h3>Email</h3><p><a href="mailto:info@esempio.it">info@esempio.it</a></p></div>
+        <div><h3>Telefono</h3><p><a href="tel:+390200000000">+39 02 0000 0000</a></p></div>
+        <div><h3>Indirizzo</h3><p>Via Esempio 1, 20100 Milano</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Nome Azienda · Via Esempio 1, 20100 Milano</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

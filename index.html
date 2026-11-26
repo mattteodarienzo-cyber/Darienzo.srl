@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home – Nome Azienda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Pulsante che apre/chiude il menu -->
+  <button class="menu-btn" id="menuBtn" aria-label="Apri il menu" aria-expanded="false" aria-controls="menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <!-- Menu laterale a scomparsa -->
+  <nav class="menu" id="menu" aria-label="Menu principale">
+    <p class="menu-logo">Nome Azienda</p>
+    <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="prodotti.html">Prodotti</a></li>
+        <li><a href="chi-siamo.html">Chi siamo</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+    </ul>
+  </nav>
+  <div class="overlay" id="overlay"></div>
+
+  <main>
+    <section class="hero">
+      <h1>Scrivi qui il messaggio più importante della tua azienda.</h1>
+      <p>Una frase semplice che spiega cosa fate e per chi. Sostituiscila con le tue parole.</p>
+      <a class="btn" href="prodotti.html">Scopri i prodotti</a>
+    </section>
+    <section class="content">
+      <h2>Perché sceglierci</h2>
+      <div class="rows">
+        <div><h3>Qualità</h3><p>Descrivi in una riga il tuo primo punto di forza.</p></div>
+        <div><h3>Esperienza</h3><p>Descrivi in una riga il tuo secondo punto di forza.</p></div>
+        <div><h3>Assistenza</h3><p>Descrivi in una riga il tuo terzo punto di forza.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Nome Azienda · Via Esempio 1, 20100 Milano</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

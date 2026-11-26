@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chi siamo – Nome Azienda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Pulsante che apre/chiude il menu -->
+  <button class="menu-btn" id="menuBtn" aria-label="Apri il menu" aria-expanded="false" aria-controls="menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <!-- Menu laterale a scomparsa -->
+  <nav class="menu" id="menu" aria-label="Menu principale">
+    <p class="menu-logo">Nome Azienda</p>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="prodotti.html">Prodotti</a></li>
+        <li><a href="chi-siamo.html" aria-current="page">Chi siamo</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+    </ul>
+  </nav>
+  <div class="overlay" id="overlay"></div>
+
+  <main>
+    <section class="content">
+      <h1>Chi siamo</h1>
+      <p class="lead">Racconta in due frasi come è nata l'azienda.</p>
+      <p>Qui puoi scrivere la vostra storia, i valori in cui credete e le persone che lavorano con voi. Basta aprire questo file con un editor di testo e sostituire queste righe.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Nome Azienda · Via Esempio 1, 20100 Milano</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
